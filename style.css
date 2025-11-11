@@ -1,0 +1,47 @@
+.jumbotron {
+  padding-top: 2rem;
+  background-color: #7e57c2;
+}
+.jumbotron h1 {
+  color: #fff;
+}
+.jumbotron p {
+  color: #fff;
+}
+#aboutme {
+  background-color: #9575cd;
+}
+
+#aboutme p {
+  color: white;
+}
+
+#aboutme h2 {
+  font-weight: bold;
+  color: white;
+}
+#Projects {
+  background-color: #7e57c2;
+}
+#Projects h2 {
+  color: white;
+}
+#Skills {
+  background-color: #9575cd;
+}
+#contact {
+  background-color: #7e57c2;
+}
+#contact h2 {
+  font-weight: bold;
+  color: white;
+}
+#contact .form-label {
+  color: white;
+}
+.footer {
+  background-color: #5e35b1;
+  color: white;
+  padding: 1rem 0;
+  text-align: center;
+}
